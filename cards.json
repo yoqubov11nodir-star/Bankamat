@@ -1,0 +1,26 @@
+{
+    "8600123412341234": {
+        "password": "7777",
+        "balance": 498000.0,
+        "owner": "Nodir yoqubov",
+        "phone": "+998991025856",
+        "sms_service": false,
+        "blocked": false
+    },
+    "9860123456789012": {
+        "password": "1111",
+        "balance": 200000,
+        "owner": "Dilshod Karimov",
+        "phone": "+998931112233",
+        "sms_service": true,
+        "blocked": true
+    },
+    "8600895746214596": {
+        "password": "1111",
+        "balance": 199990.0,
+        "owner": "Ismoil Valiyev",
+        "phone": "+998931112233",
+        "sms_service": false,
+        "blocked": false
+    }
+}
